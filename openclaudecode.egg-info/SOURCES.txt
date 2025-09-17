@@ -1,0 +1,8 @@
+README.md
+setup.py
+openclaudecode.egg-info/PKG-INFO
+openclaudecode.egg-info/SOURCES.txt
+openclaudecode.egg-info/dependency_links.txt
+openclaudecode.egg-info/entry_points.txt
+openclaudecode.egg-info/requires.txt
+openclaudecode.egg-info/top_level.txt
